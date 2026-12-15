@@ -1,0 +1,49 @@
+[
+  {
+    "catalog": "https://raw.githubusercontent.com/Lshisi/XiaoJiAutoKey-Plugins/main/catalog.json",
+    "error": "历史目录未读取：SourceHTTPError"
+  },
+  {
+    "catalog": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins/releases/download/catalog/catalog.json",
+    "error": "历史目录未读取：SourceHTTPError"
+  },
+  {
+    "error": "so.gitee.com 返回 HTTP 405",
+    "platform": "gitee"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.driver.xiaoji",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.driver.dd",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.driver.usb",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.page.baixiaosheng",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.page.usage",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.page.overlay",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  },
+  {
+    "error": "gitee.com 返回 HTTP 401",
+    "id": "xiaoji.pet.xiaoji",
+    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
+  }
+]
