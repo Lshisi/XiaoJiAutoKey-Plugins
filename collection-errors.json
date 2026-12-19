@@ -2,5 +2,9 @@
   {
     "error": "so.gitee.com 返回 HTTP 405",
     "platform": "gitee"
+  },
+  {
+    "error": "File is not a zip file",
+    "id": "xiaoji.pet.xiaoji"
   }
 ]
