@@ -1,6 +1,45 @@
 [
   {
+    "error": "地址必须指向公共网络",
+    "platform": "github"
+  },
+  {
     "error": "so.gitee.com 返回 HTTP 405",
     "platform": "gitee"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.driver.xiaoji",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.driver.dd",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.driver.usb",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.page.baixiaosheng",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.page.usage",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.page.overlay",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
+  },
+  {
+    "error": "地址必须指向公共网络",
+    "id": "xiaoji.pet.xiaoji",
+    "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
   }
 ]
