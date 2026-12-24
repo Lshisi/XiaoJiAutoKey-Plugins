@@ -23,11 +23,6 @@
     "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
   },
   {
-    "error": "[Errno -2] Name or service not known",
-    "id": "xiaoji.page.baixiaosheng",
-    "repository": "https://gitee.com/fourteen-fourteen/xiao-ji-auto-key-plugins"
-  },
-  {
     "error": "地址必须指向公共网络",
     "id": "xiaoji.page.baixiaosheng",
     "repository": "https://github.com/Lshisi/XiaoJiAutoKey-Plugins"
