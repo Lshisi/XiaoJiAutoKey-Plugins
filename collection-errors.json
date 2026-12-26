@@ -2,5 +2,37 @@
   {
     "error": "so.gitee.com 返回 HTTP 405",
     "platform": "gitee"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.driver.xiaoji"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.driver.usb"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.page.baixiaosheng"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.page.baixiaosheng"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.page.usage"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.page.usage"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.pet.xiaoji"
+  },
+  {
+    "error": "raw.githubusercontent.com 返回 HTTP 503",
+    "id": "xiaoji.pet.xiaoji"
   }
 ]
